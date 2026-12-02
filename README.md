@@ -93,12 +93,20 @@ You can see my personal devlogs on my youtube channel <a target="_blamk" href="h
 
 <hr>
 
+### Easy Class Share 🎒
+
+I built this Android app for my LEGO robotics lessons so I can send a link or a short message to every student device at once. Kids can open the link with one tap. It works online across networks or over the same Wi-Fi without an internet connection.
+
+[View the project](https://github.com/sams7891/easyClassShare) · [Download the Android app](https://github.com/sams7891/easyClassShare/releases/latest)
+
+<hr>
+
 ### HP Chromebook 14 G7 → Fedora Linux 🐧
 
 <br>
 
 <a href="https://github.com/sams7891/hp-chromebook-to-14-g7-fedora-linux" target="_blank">
-  <img width="900" alt="HP Chromebook 14 G7 running Fedora Xfce" src="https://raw.githubusercontent.com/sams7891/sams7891/master/assets/chromebook-fedora-cover.jpg" />
+  <img width="900" alt="Fedora Xfce live desktop on my HP Chromebook 14 G7" src="https://raw.githubusercontent.com/sams7891/hp-chromebook-to-14-g7-fedora-linux/master/images/08-fedora-xfce-live.jpg" />
 </a>
 <p align="center"><em>Click the picture</em></p>
 
